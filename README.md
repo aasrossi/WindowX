@@ -7,7 +7,7 @@ This is a Windows utility that lets you **resize and position any window** to ex
 
 ## Historical Tidbit
 
-As an avid gamer I find it very difficult to understand why some games like Fallout76 do not allow users to make their game screen conform to specific monitor sizes outside the realm of their defaults. It is very annoying and Fallout76 isn't the only game which does this. So on my search for the perfect fix I found a program called [Sizer 4.0](https://www.brianapps.net/sizer4/). I loved every aspect of this program, but I really wanted to control the source in case Sizer went by way of RocketDock in the near future; so I made this clone.
+As an avid gamer I find it very difficult to understand why some games like Fallout76 do not allow users to make their game screen conform to specific monitor sizes outside the realm of their defaults. It is very annoying and Fallout76 isn't the only game which does this. So on my search for the perfect fix I found a program called [Sizer 4.0](https://www.brianapps.net/sizer4/). I loved every aspect of this program, but I really wanted to control the source in case Sizer went by way of RocketDock in the near future; so I made this clone in an effort to have code I can modify indefinitely. I am tired on waiting for developers who do not communicate. There is way too much burn out in this industry.
 
 <br>
 
