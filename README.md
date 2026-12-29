@@ -34,7 +34,7 @@ As an avid gamer I find it very difficult to understand why some games like Fall
 
 ---
 
-## How It Works (The Simple Version)
+## How It Works
 
 WindowX sits quietly in your **Windows system tray** until you need it:
 
