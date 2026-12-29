@@ -1,0 +1,10 @@
+<Project>
+
+  <PropertyGroup>
+	<!-- bin\Debug and bin\Release, without a target framework subfolder. -->
+	<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+	<AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+	<PublishDir>bin\Publish\</PublishDir>
+  </PropertyGroup>
+
+</Project>
